@@ -1,0 +1,7 @@
+node_modules
+dist
+.env
+*.log
+docs/*.wav
+docs/*.mp4
+docs/lantern-demo-check.png
